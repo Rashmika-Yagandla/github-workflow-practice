@@ -1,0 +1,15 @@
+name: GitHub Workflow Demo
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Message
+        run: echo "GitHub Actions workflow executed successfully!"
